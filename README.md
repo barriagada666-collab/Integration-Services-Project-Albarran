@@ -1,6 +1,8 @@
-
 ![Logo](https://i.imgur.com/ntON9y1.png)
 # Integration Services Project Albarran
+
+[![CI](https://img.shields.io/github/actions/workflow/status/barriagada666-collab/Integration-Services-Project-Albarran/main.yml?branch=master&label=CI&logo=github&style=for-the-badge&labelColor=24292f)](https://github.com/barriagada666-collab/Integration-Services-Project-Albarran/actions/workflows/main.yml)
+
 
 Este repositorio contiene la solución SSIS, la base de datos relacional, la base de datos dimensional, scripts de creación de procedimientos almacenados y otros elementos utilizados en el proyecto de Inteligencia de Negocios para la Mueblería Albarrán.
 
@@ -60,4 +62,3 @@ Y la tabla de hechos:
 - [@Franco_Reyes](https://github.com/frankiwi6x6)
 - [@Ivan_Diaz](https://github.com/)
 - [@Boris_Arriagada](https://www.github.com/barriagada666)
-
