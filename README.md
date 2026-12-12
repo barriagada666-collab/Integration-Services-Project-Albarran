@@ -3,7 +3,6 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/barriagada666-collab/Integration-Services-Project-Albarran/main.yml?branch=master&label=CI&logo=github&style=for-the-badge&labelColor=24292f)](https://github.com/barriagada666-collab/Integration-Services-Project-Albarran/actions/workflows/main.yml)
 
-
 Este repositorio contiene la solución SSIS, la base de datos relacional, la base de datos dimensional, scripts de creación de procedimientos almacenados y otros elementos utilizados en el proyecto de Inteligencia de Negocios para la Mueblería Albarrán.
 
 ## Descripción del Proyecto
@@ -55,7 +54,6 @@ Y la tabla de hechos:
 2. Restaurar las bases de datos relacional y dimensional en SQL Server.
 3. Ejecutar los paquetes SSIS para cargar los datos en la base de datos dimensional.
 4. Utilizar herramientas de BI para analizar los datos en la base de datos dimensional.
-
 
 ## - Autores
 
